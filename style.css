@@ -1,0 +1,149 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+}
+
+body {
+    background-color: #ffffff; 
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    min-height: 100vh;     
+}
+
+
+.card-container {
+    background-color: rgb(249, 255, 193);
+    width: 700px;
+    border-radius: 30px; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); 
+    display: flex; 
+    overflow: hidden; 
+}
+
+.result-section {
+    width: 50%; 
+    background: linear-gradient(to bottom, #7755FF, #2F2CE9); 
+    border-radius: 30px; 
+    padding: 40px;
+    text-align: center;
+    color: #c8c7ff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.result-section .title {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.score-circle {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%; 
+    background: linear-gradient(to bottom, #4D21C9, #2421CA00); 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 0;
+}
+
+.score-circle h1 {
+    font-size: 60px;
+    color: rgb(149, 255, 175);
+    font-weight: 800;
+}
+
+.result-section h2 {
+    color: rgb(142, 250, 196);
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.description {
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.summary-section {
+    width: 50%;
+    padding: 40px;
+}
+
+.title-dark {
+    color: #c9863a;
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.list-item {
+    display: flex;
+    justify-content: space-between; 
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.list-item .score {
+    color: #000000; 
+}
+.list-item b {
+    color: #000000; 
+}
+
+.reaction {
+    background-color: #ffb7f9; 
+    color: #000000; 
+}
+
+.memory {
+    background-color: #ffa2fa; 
+    color: #000000;
+}
+
+.verbal {
+    background-color: #efa0ff; 
+    color: #000000; 
+}
+
+.visual {
+    background-color: #e693ff; 
+    color: #000000; 
+}
+
+.btn-continue {
+    width: 100%;
+    background-color: #9c2fcf;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.btn-continue:hover {
+    background-color: #587ddb; 
+}
+
+@media (max-width: 600px) {
+    .card-container {
+        flex-direction: column; 
+        width: 100%;
+        border-radius: 0;
+        box-shadow: none;
+    }
+    .result-section, .summary-section {
+        width: 100%;
+        border-radius: 0 0 30px 30px; 
+    }
+}
